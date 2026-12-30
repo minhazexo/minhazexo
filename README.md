@@ -13,6 +13,7 @@ I build web applications with TypeScript, React, Next.js, and Node.js. My work r
 | [**Black Hole Simulation**](https://blackholesimulation.vercel.app/) | Move the camera around a rotating black hole to see how gravity bends light from the disk of gas surrounding it. | [Code](https://github.com/minhazexo/blackwhole-simulation) |
 | [**ImageTools**](https://imtools.vercel.app/) | Compress, resize, and convert images directly in the browser without uploading them to a server. | [Code](https://github.com/minhazexo/image-tools) |
 | [**RepoCall**](https://d2k6169o8w197f.cloudfront.net/) | Uses Amazon Bedrock to summarize recent work and suggest next steps, with links to the relevant GitHub commits, issues, and files. | [Code](https://github.com/minhazexo/repo-call) |
+| [**RScan (cam-clone)**](https://camscannerclone.vercel.app/) | Turns photos and PDFs into clean scans with perspective correction and contrast adjustments. Files stay on your device. | [Code](https://github.com/minhazexo/cam-clone) |
 
 [Explore more projects](https://minhazexo.vercel.app/#projects)
 
