@@ -10,9 +10,9 @@ I build web applications with TypeScript, React, Next.js, and Node.js. My work r
 
 | Project | What it does | Source |
 | --- | --- | --- |
-| [**RepoCall**](https://d2k6169o8w197f.cloudfront.net/) | Helps developers pick up where they left off. It uses Amazon Bedrock to summarize recent work and links each briefing back to GitHub commits, issues, and files. | [Code](https://github.com/minhazexo/repo-call) |
-| [**RScan**](https://camscannerclone.vercel.app/) | Turns photos and PDFs into clean scans. Perspective correction and contrast adjustments run in the browser, so documents stay on the device. | [Code](https://github.com/minhazexo/cam-clone) |
-| [**GadgetWallet**](https://gadgetwallet.vercel.app/shop) | Lets shoppers browse electronics and save items in a cart. Store managers can update the catalog from an admin dashboard. | [Code](https://github.com/minhazexo/gadget-wallet) |
+| [**Black Hole Simulation**](https://blackholesimulation.vercel.app/) | Move the camera around a rotating black hole to see how gravity bends light from the disk of gas surrounding it. | [Code](https://github.com/minhazexo/blackwhole-simulation) |
+| [**ImageTools**](https://imtools.vercel.app/) | Compress, resize, and convert images directly in the browser without uploading them to a server. | [Code](https://github.com/minhazexo/image-tools) |
+| [**RepoCall**](https://d2k6169o8w197f.cloudfront.net/) | Uses Amazon Bedrock to summarize recent work and suggest next steps, with links to the relevant GitHub commits, issues, and files. | [Code](https://github.com/minhazexo/repo-call) |
 
 [Explore more projects](https://minhazexo.vercel.app/#projects)
 
