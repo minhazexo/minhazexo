@@ -10,14 +10,14 @@ I build online stores, admin dashboards and browser tools with TypeScript, React
 
 | Project | What to try or inspect |
 | --- | --- |
-| [**Bag Bari**](https://github.com/minhazexo/bag-style) | Compare the [mobile storefront](https://github.com/minhazexo/bag-style/blob/main/screenshots/gold/wa-hero-375.png) and [cart](https://github.com/minhazexo/bag-style/blob/main/screenshots/gold/pre-cart-375.png). Shoppers can start a WhatsApp conversation or place a cash-on-delivery order. |
+| [**Bag Bari**](https://github.com/minhazexo/bag-style) | [Try the store demo](https://bagbari.vercel.app/demo) and preview a WhatsApp order without sending it. On the [live store](https://bagbari.vercel.app/), shoppers can save bags, check delivery costs and order by chat or cash on delivery. |
 | [**ImageTools**](https://github.com/minhazexo/image-tools) | [Convert a batch of photos](https://imtools.vercel.app/batch) to WebP and download one ZIP. The browser handles the conversion locally. |
 | [**Physics department portal**](https://github.com/minhazexo/gbcphy) | [Explore the portal](https://gbcphy.vercel.app/) for Government Bangla College. It combines academic resources and class schedules with staff tools for approving registrations and managing content. |
 | [**RScan**](https://github.com/minhazexo/cam-clone) | [Clean up a PDF](https://camscannerclone.vercel.app/scan-pdf) on your device. The separate [photo scanner](https://camscannerclone.vercel.app/) uploads images to a Flask and OpenCV service. |
 
 ### Two storefront screenshots, 81.5% fewer bytes
 
-[ImageTools](https://github.com/minhazexo/image-tools#try-the-batch-workflow) converted the two Bag Bari screenshots above from PNG to WebP at quality 82. Together they went from **195.4 KiB to 36.2 KiB**. Both kept their original 375 × 780 dimensions. The savings depend on the images and encoder.
+[ImageTools](https://github.com/minhazexo/image-tools#try-the-batch-workflow) converted two earlier Bag Bari screenshots of the [storefront](https://github.com/minhazexo/bag-style/blob/main/screenshots/gold/wa-hero-375.png) and [cart](https://github.com/minhazexo/bag-style/blob/main/screenshots/gold/pre-cart-375.png) from PNG to WebP at quality 82. Together they went from **195.4 KiB to 36.2 KiB**. Both kept their original 375 × 780 dimensions. The savings depend on the images and encoder.
 
 ### More projects
 
